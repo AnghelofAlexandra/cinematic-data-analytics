@@ -1,0 +1,11 @@
+## Dataset
+
+This project uses the TMDB 5000 Movie Dataset, available on Kaggle.
+
+**Source:** [TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
+
+The dataset contains information about approximately 4,800 movies, including budgets, revenues, ratings, popularity, genres, cast and crew.
+
+The original CSV files are not included in this repository. To reproduce the project, download the dataset from Kaggle and place the files in the `data/raw/` directory.
+
+**Acknowledgement:** The dataset was generated using the TMDb API. This project is not endorsed or certified by TMDb.
