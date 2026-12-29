@@ -1,3 +1,81 @@
+# Cinematic Data Analytics
+
+A Python-based data analysis project exploring patterns and relationships in movie data using statistical methods and machine learning techniques.
+
+## Project Overview
+
+Cinematic Data Analytics explores the TMDB 5000 Movie Dataset to identify patterns in movie characteristics and discover relationships between variables such as budget, revenue, popularity, runtime and audience ratings.
+
+The project is developed as part of the _Software Development for Data Analysis_ university course and is intended to combine statistical analysis with practical Python implementation.
+
+The analysis is organized around three main topics:
+
+- **Principal Component Analysis (PCA) and Factor Analysis (FA)** – dimensionality reduction and identification of underlying patterns in movie data.
+- **Discriminant Analysis** – classification of observations using discriminant functions.
+- **Cluster Analysis** – grouping movies based on similarities in their characteristics.
+
+## Project Structure
+
+```text
+cinematic-data-analytics/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── src/
+│   ├── data/
+│   │   ├── preprocessing/
+│   │   └── processing/
+│   │
+│   └── theme_1/
+│       └── acp.py
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## Current Progress
+
+### Data Preparation – Completed
+
+- Loading and merging the original movie and credits datasets.
+- Initial data exploration and descriptive statistics.
+- Identification and treatment of missing and zero values.
+- Median imputation for missing numerical values.
+- Selection of six numerical variables:
+  - Budget
+  - Revenue
+  - Popularity
+  - Runtime
+  - Vote average
+  - Vote count
+- Standardization of the selected variables.
+
+### Theme 1 – PCA and Factor Analysis
+
+**Principal Component Analysis (PCA) – In Progress**
+
+- Calculation of the correlation matrix.
+- Beginning the eigenvalue and eigenvector analysis.
+
+**Factor Analysis (FA) – Planned**
+
+### Upcoming Stages
+
+- Discriminant Analysis.
+- Cluster Analysis.
+
+## Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
 ## Dataset
 
 This project uses the TMDB 5000 Movie Dataset, available on Kaggle.
@@ -9,3 +87,38 @@ The dataset contains information about approximately 4,800 movies, including bud
 The original CSV files are not included in this repository. To reproduce the project, download the dataset from Kaggle and place the files in the `data/raw/` directory.
 
 **Acknowledgement:** The dataset was generated using the TMDb API. This project is not endorsed or certified by TMDb.
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/AnghelofAlexandra/cinematic-data-analytics.git
+cd cinematic-data-analytics
+```
+
+2. Create and activate a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+3. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Download the dataset from Kaggle and place the CSV files in `data/raw/`.
+
+5. Run the analysis modules from the project root directory.
+
+## Project Status
+
+This project is under development. The implementation and documentation will be updated as each analysis stage is completed.
